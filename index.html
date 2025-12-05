@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LilacGame - Магазин настольных игр</title>
+    <meta name="description" content="Интернет-магазин настольных игр для всей семьи в лиловых тонах">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Дополнительные стили для украшений */
+        .decorative-dot {
+            width: 8px;
+            height: 8px;
+            background: #ff4081;
+            border-radius: 50%;
+            display: inline-block;
+            margin: 0 5px;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.8; }
+            50% { transform: scale(1.3); opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>LilacGame <span class="decorative-dot"></span> Игровой рай</h1>
+        <nav>
+            <ul>
+                <li><a href="#catalog">Каталог игр</a></li>
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+                <li>
+                    <button id="cart-btn" class="cart-icon" aria-label="Корзина">
+                        🛍️ <span id="cart-count">0</span>
+                    </button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="catalog">
+            <h2>Каталог настольных игр</h2>
+            <p style="text-align: center; color: #9c27b0; margin-bottom: 2rem; font-style: italic;">
+                Откройте для себя мир увлекательных игр в нашем каталоге!
+            </p>
+            <div id="products-container" class="products">
+                <!-- Товары будут добавлены через JS -->
+            </div>
+        </section>
+
+        <section id="about">
+            <h2>О нашем магазине</h2>
+            <p class="desc">
+                Добро пожаловать в <strong>LilacGame</strong> – ваш портал в мир настольных игр! 
+                Мы создали это волшебное пространство для всех, кто ценит живое общение, 
+                стратегическое мышление и незабываемые эмоции. Каждая игра в нашем магазине 
+                – это новый увлекательный мир, наполненный приключениями, смехом и дружеским 
+                соперничеством.
+            </p>
+            <p class="desc">
+                От классической Монополии до современных стратегических шедевров – мы собрали 
+                лучшие игры, которые объединяют семьи, друзей и коллег. Наша миссия – дарить 
+                радость и развивать креативное мышление через игру.
+            </p>
+            <h3>Почему выбирают именно нас?</h3>
+            <ul>
+                <li><b>Более 500 игр в ассортименте.</b> От классических хитов (Монополия, Каркассон) до новейших релизов и эксклюзивных изданий.</li>
+                <li><b>Экспертные консультации.</b> Наша команда – это фанаты игр, которые помогут подобрать идеальный вариант именно для вас.</li>
+                <li><b>Игротеки и тест-драйвы.</b> Регулярные встречи, турниры и возможность попробовать игры перед покупкой.</li>
+                <li><b>Быстрая доставка в стильной упаковке.</b> Отправка заказов в день оформления в фирменной лиловой упаковке.</li>
+                <li><b>Система лояльности.</b> Накопительные бонусы и специальные предложения для постоянных клиентов.</li>
+            </ul>
+        </section>
+
+        <section id="contacts">
+            <h2>Контакты и поддержка</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; margin-top: 1.5rem;">
+                <div>
+                    <h3 style="color: #9c27b0; margin-bottom: 0.5rem;">📍 Адрес</h3>
+                    <p>г. Якутск, ул. Строителей, 8<br>ТЦ "КИТ", 3 этаж</p>
+                </div>
+                <div>
+                    <h3 style="color: #9c27b0; margin-bottom: 0.5rem;">📞 Телефоны</h3>
+                    <p>+7 (914) 275-88-99 (заказы)<br>+7 (924) 466-33-22 (консультации)</p>
+                </div>
+                <div>
+                    <h3 style="color: #9c27b0; margin-bottom: 0.5rem;">✉️ Электронная почта</h3>
+                    <p>info@lilacgame-ykt.ru<br>support@lilacgame-ykt.ru</p>
+                </div>
+                <div>
+                    <h3 style="color: #9c27b0; margin-bottom: 0.5rem;">🕐 Время работы</h3>
+                    <p>Пн-Пт: 10:00 - 20:00<br>Сб-Вс: 10:00 - 22:00</p>
+                </div>
+            </div>
+            
+            <div style="margin-top: 2rem;">
+                <h3 style="color: #9c27b0; margin-bottom: 1rem;">🗺️ Как нас найти</h3>
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2301.58968529235!2d129.73178777694626!3d62.028843771283254!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5bf63d6cc2f6e8c5%3A0x257a3d6e2a2a3c15!2z0YPQuy4g0JvQtdGA0LzQtdC90YLQvtCy0LAsIDM1LCDQr9C60YDRj9Cx0YIsINCf0YDQuNC90L7QttC10YDRgdC40LrQsCDRgNCw0LnQvtC9LCDQoNC-0YHRgdC40Y8sIDY3NzAwMA!5e0!3m2!1sru!2sru!4v1743800000000!5m2!1sru!2sru"
+                    width="100%" 
+                    height="400" 
+                    style="border: 2px solid #e8d6ff; border-radius: 10px;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p> &copy; 2025 GameBoard - Магазин настольных игр. Все права защищены.</p>
+    </footer>
+
+    <!-- Модальное окно корзины -->
+    <div id="cart-modal" class="modal hidden">
+        <div class="modal-content">
+            <span id="close-cart" class="close">&times;</span>
+            <h2 style="color: #8a2be2;">🛒 Ваша игровая корзина</h2>
+            <p style="text-align: center; color: #9c27b0; margin-bottom: 1.5rem; font-size: 0.95rem;">
+                Проверьте свой выбор и оформляйте заказ!
+            </p>
+            <div id="cart-items"></div>
+            <p class="total">✨ Итого: <span id="total-price">0 ₽</span></p>
+            <button id="checkout-btn">🎁 Оформить заказ</button>
+            <p style="text-align: center; margin-top: 1rem; font-size: 0.85rem; color: #888;">
+                Бесплатная доставка при заказе от 5 000 ₽
+            </p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
